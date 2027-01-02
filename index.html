@@ -1,16 +1,15 @@
 <!doctype html>
-<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>VoxelCraft</title><link rel="stylesheet" href="style.css"></head>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>BLOCKHAVEN</title><link rel="stylesheet" href="style.css"></head>
 <body>
 <canvas id="game"></canvas>
-<div id="skyShade"></div>
+<div id="skyShade"></div><div id="sunGlow"></div><div id="vignette"></div>
+<div id="topBar"><div class="brand"><i></i><span>BLOCK</span>HAVEN</div><div id="worldTime"><b id="timeText">08:24</b><small>WORLD · 01</small></div></div>
 <div id="crosshair"><i></i><b></b></div>
-<div id="topBar"><div class="brand">VOXEL<span>CRAFT</span></div><div id="status">WORLD 1 · DAY 1</div></div>
-<div id="vignette"></div>
-<div id="start"><div class="panel"><div class="logo"><b>VOXEL</b><strong>CRAFT</strong></div><p>Survive. Build. Explore.</p><button id="play">PLAY WORLD</button><small>Click to capture mouse · WASD move · Space jump · 1–6 blocks</small></div></div>
-<div id="hurt"></div>
-<div id="hotbar"></div>
-<div id="coords"></div>
-<div id="tip"></div>
-<div id="touch"><div id="stick"><div id="knob"></div></div><button id="jump" class="round">↑</button><button id="mine" class="round">⛏</button></div>
+<div id="start"><div class="menuShade"></div><div class="panel"><div class="eyebrow">SURVIVAL WORLD</div><div class="logo"><strong>BLOCK</strong><b>HAVEN</b></div><p>Find shelter. Gather resources. Stay alive.</p><button id="play"><span>ENTER WORLD</span><small>Solo Survival</small></button><div class="controls"><span><kbd>WASD</kbd> Move</span><span><kbd>SPACE</kbd> Jump</span><span><kbd>Mouse</kbd> Look</span><span><kbd>LMB</kbd> Mine</span></div></div></div>
+<div id="objective"><small>ACTIVE OBJECTIVE</small><b>Gather 4 Oak Logs</b><div><i id="questFill"></i></div></div>
+<div id="damage"></div><div id="tips"></div>
+<div id="hearts"></div><div id="hunger"></div><div id="hotbar"></div>
+<div id="coords"></div><div id="biome"></div>
+<div id="touch"><div id="stick"><div id="knob"></div></div><button id="jump" class="round">↑</button><button id="mine" class="round">◆</button></div>
 <script src="game.js"></script>
 </body></html>
