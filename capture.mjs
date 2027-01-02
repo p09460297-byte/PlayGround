@@ -48,7 +48,10 @@ try {
       document.title === 'Marktplatz' &&
       document.querySelectorAll('.products .item').length === 5 &&
       Boolean(document.querySelector('#sell')) &&
-      document.querySelector('#money')?.textContent.trim() === '120'
+      Boolean(document.querySelector('#priceSlider')) &&
+      document.querySelectorAll('.shop-item .shop-price').length === 5 &&
+      document.querySelector('#money')?.textContent.trim() === '20' &&
+      document.querySelector('#shopMoney')?.textContent.trim() === '20 €'
     )
     if (!valid) throw new Error(`Rendered game checks failed in ${name} view.`)
     await page.screenshot({ path: join(output, `final-${name}.png`), fullPage: false })
